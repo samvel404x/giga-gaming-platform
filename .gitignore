@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+
+.vite-dev*.log
+.vite-dev*.err
+.static-server*.log
+.static-server*.err
+
+.chrome-*/
+*.local
